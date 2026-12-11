@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "hello-halo-blog",
+    "title": "你好，欢迎来到我的个人博客",
+    "date": "2026-12-11",
+    "category": "建站记录",
+    "tags": ["GitHub Pages", "博客", "起步"],
+    "cover": "images/cover-welcome.svg",
+    "summary": "这是我的第一篇博客文章，记录如何用极简静态框架在 GitHub Pages 上搭建一个清爽的 Halo 风格个人写作空间。",
+    "file": "posts/hello-halo-blog.md",
+    "pinned": true,
+    "readTime": "3 分钟"
+  },
+  {
+    "slug": "markdown-guide",
+    "title": "Markdown 写作与排版效果演示",
+    "date": "2026-12-10",
+    "category": "写作指南",
+    "tags": ["Markdown", "排版", "效率"],
+    "cover": "images/cover-markdown.svg",
+    "summary": "一篇文章看懂本博客支持的 Markdown 语法：自动生成目录、代码块一键复制、表格、引用块、任务列表与图片点击放大。",
+    "file": "posts/markdown-guide.md",
+    "pinned": false,
+    "readTime": "4 分钟"
+  },
+  {
+    "slug": "weekend-notes",
+    "title": "周末随笔：在安静的角落记录日常",
+    "date": "2026-12-08",
+    "category": "生活随笔",
+    "tags": ["随笔", "思考", "图文"],
+    "cover": "images/cover-notes.svg",
+    "summary": "一篇图文混排的随笔示例，展示博客如何自然呈现长文阅读与插图，适合用来写日记、游记或摄影记录。",
+    "file": "posts/weekend-notes.md",
+    "pinned": false,
+    "readTime": "2 分钟"
+  }
+]

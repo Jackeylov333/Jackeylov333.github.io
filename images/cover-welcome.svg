@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="50%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#g1)"/>
+  <circle cx="780" cy="110" r="140" fill="#93c5fd" opacity="0.32"/>
+  <circle cx="150" cy="460" r="180" fill="#a5b4fc" opacity="0.28"/>
+  <!-- Minimal browser / editorial card mockup -->
+  <rect x="210" y="95" width="540" height="350" rx="20" fill="#ffffff" opacity="0.96"/>
+  <rect x="210" y="95" width="540" height="44" rx="20" fill="#f8fafc"/>
+  <circle cx="242" cy="117" r="6" fill="#cbd5e1"/>
+  <circle cx="262" cy="117" r="6" fill="#cbd5e1"/>
+  <circle cx="282" cy="117" r="6" fill="#cbd5e1"/>
+  <rect x="256" y="172" width="120" height="16" rx="8" fill="url(#accent)"/>
+  <rect x="256" y="206" width="380" height="22" rx="8" fill="#1e293b"/>
+  <rect x="256" y="246" width="440" height="12" rx="6" fill="#cbd5e1"/>
+  <rect x="256" y="270" width="400" height="12" rx="6" fill="#cbd5e1"/>
+  <rect x="256" y="294" width="320" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="256" y="344" width="136" height="44" rx="12" fill="url(#accent)"/>
+  <rect x="408" y="344" width="110" height="44" rx="12" fill="#f1f5f9"/>
+</svg>
